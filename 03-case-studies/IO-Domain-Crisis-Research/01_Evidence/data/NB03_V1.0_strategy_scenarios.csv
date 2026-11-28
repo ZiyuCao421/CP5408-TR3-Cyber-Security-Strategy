@@ -1,0 +1,5 @@
+strategy,policy,incremental_planned_tco_sgd,migration_probability,disruption_given_migration,disruption_loss_pct_arr,io_removal_residual_loss_fraction,basis
+A,retain and harden,0,0,0.2,1.5,1,ILLUSTRATIVE
+B,immediate migration,100000,1,0.2,1.5,0.05,ILLUSTRATIVE
+C,phased migration,70000,1,0.1,1.5,0.15,ILLUSTRATIVE
+D,trigger-based standby,40000,0.2,0.15,1.5,0.25,ILLUSTRATIVE

@@ -1,0 +1,6 @@
+asset_id,business_service,owner,rto_minutes,criticality,status
+SSO,Identity,IT Operations,30,core,PROPOSED
+API,Production API,IT Operations,60,core,PROPOSED
+PORTAL,Customer portal,IT Operations,120,core,PROPOSED
+EMAIL,Corporate email,IT Operations,240,support,PROPOSED
+WEB,Marketing site,IT Operations,1440,support,PROPOSED

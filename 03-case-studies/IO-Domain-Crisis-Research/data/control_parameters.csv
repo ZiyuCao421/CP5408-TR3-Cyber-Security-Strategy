@@ -1,0 +1,6 @@
+control_id,risk_id,affected_variable,effect_low,effect_mode,effect_high,evidence_grade,verification_status,evidence_ids,owner
+K1,R4,frequency,,,,B,planned,E10,Security
+K2,R1b,loss,,,,D,planned,C7,Engineering
+K3,R5,conditional_probability,,,,D,planned,C7,Engineering
+K4,R6b,loss,,,,D,planned,C6,Security
+K5,R10,frequency,,,,D,planned,C6,Operations

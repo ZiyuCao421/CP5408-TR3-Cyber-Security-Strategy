@@ -1,0 +1,9 @@
+source,target,dependency_group,logic,status
+IO,ACCESS,namespace,OR,ASSUMED
+ALT,ACCESS,namespace,OR,ASSUMED
+DNS_SHARED,ACCESS,dns,AND,ASSUMED
+ACCESS,SSO,access,AND,ASSUMED
+SSO,API,identity,AND,ASSUMED
+SSO,PORTAL,identity,AND,ASSUMED
+ACCESS,EMAIL,access,AND,ASSUMED
+ACCESS,WEB,access,AND,ASSUMED

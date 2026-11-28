@@ -1,0 +1,5 @@
+strategy,policy,readiness,tco_sgd,status
+A,accept and monitor,none,,proposed
+B,commit immediate migration,requires tests,,proposed
+C,commit phased migration,requires tests,,proposed
+D,trigger-based migration,standby level unverified,,proposed

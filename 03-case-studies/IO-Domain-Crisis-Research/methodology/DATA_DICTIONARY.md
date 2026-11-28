@@ -1,0 +1,17 @@
+# Data contract v0.1
+UTF-8 CSV, header row, empty means unknown, zero means measured/explicit zero. IDs stable and unique in their own table. Evidence references separated by semicolons. Probability fractions 0–1; annual frequency events/year; losses percentage points of reference ARR (1 means 1%, not fraction .01). All low/mode/high values inclusive, ordered and nonnegative. Never replace missing estimates with zero.
+
+| File | Grain / meaning |
+|---|---|
+| evidence_register.csv | one source claim; reported_grade from source; verification_status distinguishes cited from verified |
+| legacy_inputs.csv | one original parameter; exact triangular bounds; provenance from Claude §5 and Appendix A; never edited to improve model |
+| risk_inputs.csv | one candidate event; kind determines formula; blank numeric fields mean blocked; grade describes parameter basis |
+| control_parameters.csv | one control/event mapping; claimed effect multiplier; planned means unverified target only |
+| strategy_parameters.csv | one strategy; migration policy and readiness are separate; TCO unknown |
+| domain_assets.csv | one hypothetical service; proposed RTO minutes; owner role not actual staff |
+| dependency_edges.csv | prerequisite → dependent; group logic AND/OR, scenario-only; admin access is not DNS resolution |
+| gqm_metrics.csv | one metric; target proposed; actual unknown; owner and measurement source |
+| cost_scenarios.csv | one strategy/category/year; SGD bounds; overlaps_risk_loss must be reviewed |
+| continuity_tests.csv | one trial; observed or simulated explicitly; empty template until executed |
+
+Input hashes and validation output in results/. Legacy and corrected data are separate. Notebook runs from repository root or notebooks/; outputs do not imply approval.

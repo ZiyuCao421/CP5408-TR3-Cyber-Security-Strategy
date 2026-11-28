@@ -1,0 +1,13 @@
+risk_id,event_definition,kind,horizon_years,low,mode,high,loss_low,loss_mode,loss_high,evidence_ids,parameter_grade,status,limitation
+R1a,Formal notice,trigger,5,,,,,,,E4;E6,D,UNRESOLVED,Timing chain; planned costs to TCO
+R1b,Root removal within horizon,one_off,5,,,,,,,E4;E5,D,UNRESOLVED,Conditional notice timing and exceptions
+R2,Material governance restrictions,one_off,5,,,,,,,E7;E8,D,UNRESOLVED,Define scope and dependence
+R3c,Financial loss from reputation incident,one_off,5,,,,,,,E13,D,UNRESOLVED,No firm-level data; nonfinancial separately
+R4,Domain account compromise,recurring,5,,,,,,,E9;E10,D,UNRESOLVED,Need annual frequency and per-event loss
+R5,Migration disruption,conditional,5,,,,,,,E11;E13,D,UNRESOLVED,Need migration probability and conditional severity
+R6a,Ordinary phishing,recurring,5,,,,,,,E13,D,UNRESOLVED,Do not reuse unsplit R6
+R6b,Migration-related phishing,conditional,5,,,,,,,E13,D,UNRESOLVED,Separate from ordinary phishing
+R7,Unexpected renewal price increment,one_off,5,,,,,,,E13,D,UNRESOLVED,Exclude ordinary renewal TCO
+R8,Registrar exit or loss of applicable accreditation,one_off,5,,,,,,,C6,D,UNRESOLVED,New evidence required
+R10,Accidental expiry,recurring,5,,,,,,,C6,D,UNRESOLVED,New evidence required
+R12,Shared control-plane failure,recurring,5,,,,,,,C7,D,UNRESOLVED,Avoid overlapping R4 and outage loss

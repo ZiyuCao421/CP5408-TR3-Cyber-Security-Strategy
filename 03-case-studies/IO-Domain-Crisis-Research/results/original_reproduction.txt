@@ -1,0 +1,72 @@
+SHA-256: f49618adde0631ff011268568e80a08d837f0cfbdd029e86fad8d46958a59e92
+Python: 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+== Baseline scoring card (mode values; inherent, no controls) ==
+ID     P(5y)   L  I(%ARR)   I    E=PxI  Rating  (band-midpoint E)
+R1a   0.1350  L3     1.00  I3   0.1350  Moderate (band E=0.1000, Moderate)
+R1b   0.0030  L1    15.00  I5   0.0450  Low      (band E=0.0750, Moderate) [tail rule->>=Moderate]
+R2    0.1500  L3     1.50  I3   0.2250  Moderate (band E=0.1000, Moderate)
+R3    0.1200  L3     0.60  I3   0.0720  Moderate (band E=0.1000, Moderate)
+R4    0.0500  L3     7.00  I4   0.3500  High     (band E=0.4000, High)
+R5    0.0270  L2     1.50  I3   0.0405  Low      (band E=0.0220, Low)
+R6    0.2000  L4     1.00  I3   0.2000  Moderate (band E=0.3160, High)
+R7    0.3500  L4     0.15  I2   0.0525  Moderate (band E=0.0695, Moderate)
+
+== Monte-Carlo (N=100000, seed=20261129): E %ARR over 5y, median [P10-P90] ==
+R1a    0.1730 [  0.0805-  0.3413]  Moderate
+R1b    0.0832 [  0.0360-  0.1687]  Moderate
+R2     0.4299 [  0.1618-  0.9602]  High
+R3     0.1859 [  0.0643-  0.4503]  Moderate
+R4     0.5882 [  0.2428-  1.2454]  High
+R5     0.0710 [  0.0251-  0.1763]  Moderate
+R6     0.3715 [  0.1454-  0.8136]  High
+R7     0.0702 [  0.0307-  0.1396]  Moderate
+TOTAL baseline: median 2.236  P10-P90 [1.543-3.144]  mean 2.301
+
+== Strategy comparison (K1 hardening applied to all; mean/median total E, %ARR over 5y) ==
+-- credit as specified
+  A: median  1.709  P10-P90 [ 1.184- 2.419]  mean  1.763
+  B: median  2.011  P10-P90 [ 1.252- 3.154]  mean  2.124
+  C: median  1.798  P10-P90 [ 1.172- 2.680]  mean  1.873
+  D: median  1.301  P10-P90 [ 0.891- 1.862]  mean  1.345
+-- credit halved
+  A: median  1.976  P10-P90 [ 1.381- 2.752]  mean  2.032
+  B: median  2.645  P10-P90 [ 1.786- 3.839]  mean  2.744
+  C: median  2.575  P10-P90 [ 1.773- 3.613]  mean  2.646
+  D: median  1.895  P10-P90 [ 1.317- 2.641]  mean  1.946
+
+-- risk reduction vs inherent baseline (median totals)
+   A:  23.6 %
+   B:  10.0 %
+   C:  19.6 %
+   D:  41.8 %
+
+-- paired comparison (common random numbers): P(row has lower total E than col)
+   A {'B': 0.698, 'C': 0.592, 'D': 0.01}
+   B {'A': 0.302, 'C': 0.108, 'D': 0.013}
+   C {'A': 0.408, 'B': 0.892, 'D': 0.006}
+   D {'A': 0.99, 'B': 0.987, 'C': 0.994}
+   credit halved: P(D<A)=0.752 P(D<C)=1.000 P(C<A)=0.041 P(B<A)=0.075
+
+-- per-risk medians by strategy (credit as specified)
+A {'R1a': 0.173, 'R1b': 0.083, 'R2': 0.43, 'R3': 0.186, 'R4': 0.121, 'R5': 0.071, 'R6': 0.371, 'R7': 0.07}
+B {'R1a': 0.017, 'R1b': 0.008, 'R2': 0.043, 'R3': 0.163, 'R4': 0.121, 'R5': 0.838, 'R6': 0.557, 'R7': 0.07}
+C {'R1a': 0.017, 'R1b': 0.008, 'R2': 0.064, 'R3': 0.186, 'R4': 0.182, 'R5': 0.516, 'R6': 0.557, 'R7': 0.07}
+D {'R1a': 0.052, 'R1b': 0.025, 'R2': 0.129, 'R3': 0.186, 'R4': 0.146, 'R5': 0.165, 'R6': 0.371, 'R7': 0.07}
+
+-- sensitivity: MFA claim 0.50 instead of 0.9922 (R4 only)
+  A: median 1.974 mean 2.030
+  B: median 2.286 mean 2.391
+  C: median 2.200 mean 2.274
+  D: median 1.615 mean 1.665
+
+== Range-width rule check (final P and I, max/min ratio vs grade minimum) ==
+   R1a P   ratio   23.8  grade D (min 10)  OK
+   R1a I   ratio   10.0  grade D (min 10)  OK
+   R1b P   ratio   20.0  grade B (min 3)  OK
+   R1b I   ratio    5.0  grade C (min 5)  OK
+   R2 P    ratio   10.0  grade D (min 10)  OK
+   R3 P    ratio   13.3  grade D (min 10)  OK
+   R4 P    ratio   15.0  grade D (min 10)  OK
+   R5 Pd   ratio   10.0  grade D (min 10)  OK
+   R6 P    ratio   10.0  grade D (min 10)  OK
+   R7 P    ratio   10.0  grade D (min 10)  OK

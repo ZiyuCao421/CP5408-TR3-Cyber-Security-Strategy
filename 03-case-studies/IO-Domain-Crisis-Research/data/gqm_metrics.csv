@@ -1,0 +1,7 @@
+goal_id,question_id,metric_id,definition,unit,target,actual,source,owner,frequency
+G1,Q1,M01,Verified public statements / all material statements,percent,100,,PR review log,Communications,event
+G1,Q1,M02,Stakeholder concerns documented and responded to,qualitative,review,,consultation records,Legal,quarterly
+G2,Q2,M03,Recovery time per critical service,minutes,asset RTO,,controlled tests,Engineering,semiannual
+G2,Q2,M04,Independent fallback service test pass rate,percent,100,,test log,Engineering,semiannual
+G3,Q3,M05,Privileged accounts with phishing resistant MFA / all privileged accounts,percent,100,,account audit,Security,quarterly
+G3,Q3,M06,Suppliers with approved due diligence / all suppliers,percent,100,,supplier audit,Procurement,annual

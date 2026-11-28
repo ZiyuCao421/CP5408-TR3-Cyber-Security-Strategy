@@ -1,0 +1,14 @@
+# Report source release register — 29 November 2026
+This supplements, not replaces, the frozen NB04A register. The following external claims were checked against publicly indexed official sources in this checkpoint. Full-page access limitations are stated. Cite the actual source, not this register, in the report.
+| ID | Source | Permitted claim | Limitation |
+|---|---|---|---|
+| S01 | [Kim Davies, ICANN, The Chagos Archipelago and the .io domain, 14 Nov 2024](https://www.icann.org/ru/blogs/details/the-chagos-archipelago-and-the-io-domain-14-11-2024-en) | ISO 3166-1 linkage, possible accountability changes, conditional retirement | Historical explanation, not proof of today's ISO status |
+| S02 | [IANA Top-Level Domains](https://www.iana.org/domains/root/db) | .io and .su listed active at review | Does not establish future governance or legal eligibility |
+| S03 | [IANA, Removal of .YU, 1 Apr 2010](https://www.iana.org/reports/2010/yu-report-01apr2010.html) | .yu removed 1 Apr 2010 | Historical case, not incidence rate |
+| S04 | [ICANN Board resolutions, 22 Sep 2022](https://www.icann.org/en/board-activities-and-meetings/materials/approved-resolutions-regular-meeting-of-the-icann-board-22-09-2022-en) | adopted retirement policy default five years from notice | Do not equate political announcement with notice |
+| S05 | [IANA retirement guidance](https://www.iana.org/help/cctld-retirement) | justified extension up to five additional years | Earlier mutually agreed retirement is possible under policy; NB01 models default/extension only |
+| S06 | [UK/Mauritius treaty publication, 22 May 2025](https://www.gov.uk/government/publications/ukmauritius-agreement-concerning-the-chagos-archipelago-including-diego-garcia-cs-mauritius-no12025) | signed treaty concerning Chagos | latest entry-into-force status not confirmed |
+| S07 | [ICANN RegisterFly termination notice, 16 Mar 2007](https://www.icann.org/en/announcements/details/termination-of-registerflycom-registrar-accreditation-agreement-16-3-2007-en) | registrar accreditation termination notice | gTLD contractual example, not universal ccTLD rule |
+| S08 | [UK Parliament, International Law and the Chagos Archipelago](https://commonslibrary.parliament.uk/research-briefings/CBP-10512/) | indexed extract reports 13 April 2026 statement about US support | Full page unavailable; do not assert November ratification or entry into force |
+## Exclusions
+Unverified original aggregate ccTLD retirement counts, precise Russian ESIA eligibility rules, broad downtime cost surveys, inferred royalty flows and universal registrar MFA effect sizes must not be stated as established facts. Verify primary stakeholder evidence before asserting community opinion. .tv/.amazon optional only if separately verified; core comparison .io/.su/.yu/RegisterFly sufficient for scope. No full IEEE bibliography release yet.

@@ -1,0 +1,6 @@
+control_id,operational_owner,second_line,third_line,authoriser,evidence_required,review_frequency
+K1,Security,Risk and Compliance,Internal Audit,Board delegate,Privileged account audit and authentication test,quarterly
+K2,Engineering,Risk and Compliance,Internal Audit,Board delegate,Independent fallback and service RTO test,semiannual
+K3,Engineering,Risk and Compliance,Internal Audit,Board delegate,Migration pilot and rollback test,before migration
+K4,Security,Risk and Compliance,Internal Audit,Board delegate,Migration communication and phishing response exercise,before migration
+K5,Operations,Risk and Compliance,Internal Audit,Board delegate,Renewal alerts and recovery exercise,quarterly

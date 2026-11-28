@@ -1,0 +1,3 @@
+supplier_id,corporate_registrant,phishing_resistant_mfa,transfer_lock_or_compensating_control,audit_logs,independent_recovery,exit_plan,legal_review,evidence_ref,basis
+CURRENT_REGISTRAR,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,,HYPOTHETICAL_SUPPLIER
+ALTERNATE_REGISTRAR,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,,HYPOTHETICAL_SUPPLIER

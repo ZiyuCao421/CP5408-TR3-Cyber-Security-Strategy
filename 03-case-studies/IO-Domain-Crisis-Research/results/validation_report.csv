@@ -1,0 +1,13 @@
+risk_id,status,findings
+R1a,BLOCKED,missing low; missing loss_low; not approved
+R1b,BLOCKED,missing low; missing loss_low; not approved
+R2,BLOCKED,missing low; missing loss_low; not approved
+R3c,BLOCKED,missing low; missing loss_low; not approved
+R4,BLOCKED,missing low; missing loss_low; not approved
+R5,BLOCKED,missing low; missing loss_low; not approved
+R6a,BLOCKED,missing low; missing loss_low; not approved
+R6b,BLOCKED,missing low; missing loss_low; not approved
+R7,BLOCKED,missing low; missing loss_low; not approved
+R8,BLOCKED,missing low; missing loss_low; not approved
+R10,BLOCKED,missing low; missing loss_low; not approved
+R12,BLOCKED,missing low; missing loss_low; not approved

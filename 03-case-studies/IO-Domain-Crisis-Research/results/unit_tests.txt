@@ -1,0 +1,13 @@
+test_bounds (test_model.ModelTests.test_bounds) ... ok
+test_conditional (test_model.ModelTests.test_conditional) ... ok
+test_credit (test_model.ModelTests.test_credit) ... ok
+test_gate (test_model.ModelTests.test_gate) ... ok
+test_missing (test_model.ModelTests.test_missing) ... ok
+test_one (test_model.ModelTests.test_one) ... ok
+test_recurring (test_model.ModelTests.test_recurring) ... ok
+test_tail (test_model.ModelTests.test_tail) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

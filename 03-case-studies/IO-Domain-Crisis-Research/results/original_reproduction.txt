@@ -1,5 +1,4 @@
-SHA-256: f49618adde0631ff011268568e80a08d837f0cfbdd029e86fad8d46958a59e92
-Python: 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+SHA256: f49618adde0631ff011268568e80a08d837f0cfbdd029e86fad8d46958a59e92
 == Baseline scoring card (mode values; inherent, no controls) ==
 ID     P(5y)   L  I(%ARR)   I    E=PxI  Rating  (band-midpoint E)
 R1a   0.1350  L3     1.00  I3   0.1350  Moderate (band E=0.1000, Moderate)

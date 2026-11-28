@@ -1,9 +1,9 @@
 """Validate schema/provenance and expose unresolved parameters without imputation."""
 from pathlib import Path
 import csv, math, hashlib
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 def read(name):
-    with (ROOT/'data'/name).open(encoding='utf-8',newline='') as f: return list(csv.DictReader(f))
+    with (ROOT/'01_Evidence'/'data'/name).open(encoding='utf-8',newline='') as f: return list(csv.DictReader(f))
 def audit():
     evidence={r['evidence_id'] for r in read('evidence_register.csv')}
     out=[]
@@ -23,7 +23,7 @@ def audit():
     return out
 if __name__=='__main__':
     results=audit()
-    with (ROOT/'results'/'validation_report.csv').open('w',newline='',encoding='utf-8') as f:
+    with (ROOT/'04_Results'/'validation_report.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=['risk_id','status','findings']);w.writeheader();w.writerows(results)
     for r in results: print(r)
     print('Ready:',sum(r['status']=='READY' for r in results),'of',len(results))

@@ -14,4 +14,6 @@ UTF-8 CSV, header row, empty means unknown, zero means measured/explicit zero. I
 | cost_scenarios.csv | one strategy/category/year; SGD bounds; overlaps_risk_loss must be reviewed |
 | continuity_tests.csv | one trial; observed or simulated explicitly; empty template until executed |
 
-Input hashes and validation output in results/. Legacy and corrected data are separate. Notebook runs from repository root or notebooks/; outputs do not imply approval.
+Input hashes and validation output in 04_Results/. Legacy and corrected data are separate. Notebook runs from case-study root or 03_Notebooks/; outputs do not imply approval.
+
+Canonical input path: `01_Evidence/data/`. Historical hashes in `07_Archive/manifest_sprint1.sha256` refer to the pre-migration layout.

@@ -1,0 +1,8 @@
+risk_id,kind,parameter,low,mode,high,unit,basis,limitation
+R2,one_off,p,0.04,0.15,0.40,five_year_probability,LEGACY_SCENARIO,Original model assumptions only; no calibration
+R2,one_off,loss,0.2,1.5,6,pct_reference_arr,LEGACY_SCENARIO,Original model assumptions only; no calibration
+R4,recurring,rate,0.002,0.01,0.04,events_per_year,DESIGNED_SCENARIO,Illustrative frequency range not inferred from legacy probability
+R4,recurring,loss,2,7,20,pct_reference_arr_per_event,LEGACY_SCENARIO,Original loss bounds reinterpreted for demonstration only
+R5,conditional,trigger,0.1,0.5,0.9,five_year_migration_probability,DESIGNED_SCENARIO,Illustrative migration propensity not a forecast
+R5,conditional,given,0.05,0.2,0.5,probability_given_migration,LEGACY_SCENARIO,Original scenario bounds not validated
+R5,conditional,loss,0.3,1.5,6,pct_reference_arr,LEGACY_SCENARIO,Original scenario bounds not validated

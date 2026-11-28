@@ -1,0 +1,7 @@
+source_id,organisation,source_title,url,permitted_claim,limitation
+S09,UK Parliament,Chagossian views committee announcement,https://www.parliament.uk/business/lords/media-centre/house-of-lords-media-notices/2025/december-2025/chagossians-feel-sidelined-and-demand-to-be-at-the-centre-of-decisions-affecting-them-and-their-homeland-says-lords-committee/,Survey and consultation limitations,Not representative of all Chagossians or customers
+S10,Human Rights Watch,Thats When the Nightmare Started,https://www.hrw.org/report/2023/02/15/thats-when-nightmare-started/uk-and-us-forced-displacement-chagossians-and,43 interviews and documented historical concerns,Not company-specific reputational data
+S11,UK Parliament,Chagossian views committee findings,https://publications.parliament.uk/pa/ld5901/ldselect/ldintrel/234/23405.htm,Diverse concerns regarding governance and consultation,No uniform political position inferred
+S12,Canadian Centre for Cyber Security,DNS tampering ITSAP.40.021,https://www.cyber.gc.ca/en/guidance/domain-name-system-dns-tampering-itsap40021,MFA and locks and DNSSEC recommended,No quantified registrar control effect
+S13,ICANN,Transfer Policy,https://www.icann.org/en/contracted-parties/accredited-registrars/resources/domain-name-transfers/policy,Transfers subject to applicable restrictions,Do not assume universal ccTLD applicability
+S14,ICANN,Information for Domain Name Registrants,https://www.icann.org/registrants,Registrant rights and responsibilities,Check actual applicable contracts

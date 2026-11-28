@@ -1,21 +1,22 @@
-evidence_id,claim,source_ref,reported_grade,applicability,verification_status
-E1,NIST 800-30 的频率锚点：Low = 少于每年一次但多于每 10 年一次；Very Low = 少于每 10 年一次,[1],A,3.2,CLAUDE_REPORTED_NOT_REVERIFIED
-E2,风险矩阵区分率低、可能给较小风险更高评级；序数相乘无定义,[2][3],A,第 1–2 节,CLAUDE_REPORTED_NOT_REVERIFIED
-E3,"口头概率词在受访者中对应的数值范围很宽（""very likely""：0.43–0.99）",[4],A,D2,CLAUDE_REPORTED_NOT_REVERIFIED
-E4,IO 仍在 ISO 3166-1；主权变更不会自动移除 .io；若 IO 被删，开始 5 年窗口，可延长；总体上限 10 年,[7][8],B,R1a、R1b,CLAUDE_REPORTED_NOT_REVERIFIED
-E5,自 1998 年以来 ccTLD 被移出根区仅 5 次，除 1 次外均由 ISO 列表变更触发；编码变更到移除的间隔：.zr 约 4 年、.an 约 5 年、.yu 约 7 年、.tp 约 13 年（中位数约 6 年）,[8][9][10],B,R1b,CLAUDE_REPORTED_NOT_REVERIFIED
-E6,条约 2025-05-22 签署，截至 2026 年 11 月未批准；英国落实法案在 2026 年 4 月因会期结束失效；2026-11-04 两国领导人同意年底前拟定共同计划,[17][18][19],C,R1a 因子 A,CLAUDE_REPORTED_NOT_REVERIFIED
-E7,"ICANN 表示辖区变更""可能需要调整以确保对新国家的问责""",[7],B,R2,CLAUDE_REPORTED_NOT_REVERIFIED
-E8,.su：已被 ISO 删除三十多年仍在根区 [8]；俄罗斯联邦法第 569-FZ 号（2025-12-29）自 2026-09-01 起要求 .ru/.рф/.su 登记人通过 ESIA 身份认证后才可注册/续费 [14],[8][14],B,R2,CLAUDE_REPORTED_NOT_REVERIFIED
-E9,DNS 劫持通常始于获取可修改 DNS 记录的账号凭据；Sea Turtle 战役影响至少 40 个组织、13 个国家，且包括注册商与注册局；CISA 发布 ED 19-01,[12][13],B,R4,CLAUDE_REPORTED_NOT_REVERIFIED
-E10,MFA 使被入侵风险下降 99.22%（泄露凭据情形下 98.56%），样本为 Azure AD 可疑活动账号,[11],B（适用性受限）,K1,CLAUDE_REPORTED_NOT_REVERIFIED
-E11,Google 报告约 70% 的故障来自对线上系统的变更,[15],C（单一机构）,R5,CLAUDE_REPORTED_NOT_REVERIFIED
-E12,ITIC 自报调查：>90% 大中型企业称每小时停机成本 >30 万美元,[16],C,3.3 合理性检查,CLAUDE_REPORTED_NOT_REVERIFIED
-E13,**证据缺口**：未检索到 .io 声誉冲击或 SaaS 域名迁移成本的公开基准数据,—,D,R3、R1a/R5 的 I,CLAUDE_REPORTED_NOT_REVERIFIED
-C1,Risk matrix and consequence reduction,CP5408 L10 slide 20;26,course,methodology,COURSE_CONTENT_INSPECTED
-C2,ALE ROI TCO and GQM,CP5408 L10 slide 27–33,course,methodology,COURSE_CONTENT_INSPECTED
-C3,Measurement scale and data sources,CP5408 L10 slide 40–44,course,methodology,COURSE_CONTENT_INSPECTED
-C4,Analysis and data preparation,CP5408 L10 slide 49–53,course,methodology,COURSE_CONTENT_INSPECTED
-C5,Custom scoring and normalization,CP5408 L10 slide 59–61,course,methodology,COURSE_CONTENT_INSPECTED
-C6,Governance and assurance,CP5408 L10 slide 66;74–77,course,methodology,COURSE_CONTENT_INSPECTED
-C7,Risk criteria RMF COBIT BIA ITSCM,CP5408 L10 slide 83–89,course,methodology,COURSE_CONTENT_INSPECTED
+evidence_id,claim,source_ref,reported_grade,applicability,verification_status,review_date,review_status,review_note,review_urls
+E1,NIST 800-30 的频率锚点：Low = 少于每年一次但多于每 10 年一次；Very Low = 少于每 10 年一次,[1],A,3.2,CLAUDE_REPORTED_NOT_REVERIFIED,,NOT_REVIEWED,No new external review in this sprint.,
+E2,风险矩阵区分率低、可能给较小风险更高评级；序数相乘无定义,[2][3],A,第 1–2 节,CLAUDE_REPORTED_NOT_REVERIFIED,,NOT_REVIEWED,No new external review in this sprint.,
+E3,"口头概率词在受访者中对应的数值范围很宽（""very likely""：0.43–0.99）",[4],A,D2,CLAUDE_REPORTED_NOT_REVERIFIED,,NOT_REVIEWED,No new external review in this sprint.,
+E4,IO 仍在 ISO 3166-1；主权变更不会自动移除 .io；若 IO 被删，开始 5 年窗口，可延长；总体上限 10 年,[7][8],B,R1a、R1b,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,PARTIAL,"ICANN 2024 explains conditional ISO pathway; IANA lists .io active; default five years from notice, extension up to five years. Current ISO entry not independently checked.",https://www.icann.org/ru/blogs/details/the-chagos-archipelago-and-the-io-domain-14-11-2024-en;https://www.iana.org/domains/root/db;https://www.icann.org/en/board-activities-and-meetings/materials/approved-resolutions-regular-meeting-of-the-icann-board-22-09-2022-en
+E5,自 1998 年以来 ccTLD 被移出根区仅 5 次，除 1 次外均由 ISO 列表变更触发；编码变更到移除的间隔：.zr 约 4 年、.an 约 5 年、.yu 约 7 年、.tp 约 13 年（中位数约 6 年）,[8][9][10],B,R1b,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,PARTIAL,IANA confirms .yu removal on 2010-04-01; other intervals and total count not verified. No frequency denominator.,https://www.iana.org/reports/2010/yu-report-01apr2010.html
+E6,条约 2025-05-22 签署，截至 2026 年 11 月未批准；英国落实法案在 2026 年 4 月因会期结束失效；2026-11-04 两国领导人同意年底前拟定共同计划,[17][18][19],C,R1a 因子 A,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,PARTIAL,UK Parliament search extract reports April 2026 government statement on US support; full page fetch failed. November status and law lapse not confirmed.,https://commonslibrary.parliament.uk/research-briefings/CBP-10512/
+E7,"ICANN 表示辖区变更""可能需要调整以确保对新国家的问责""",[7],B,R2,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,VERIFIED,"ICANN explicitly describes potential accountability changes following jurisdictional change; conditional, not forecast.",https://www.icann.org/ru/blogs/details/the-chagos-archipelago-and-the-io-domain-14-11-2024-en
+E8,.su：已被 ISO 删除三十多年仍在根区 [8]；俄罗斯联邦法第 569-FZ 号（2025-12-29）自 2026-09-01 起要求 .ru/.рф/.su 登记人通过 ESIA 身份认证后才可注册/续费 [14],[8][14],B,R2,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,PARTIAL,IANA lists .su active; Coordination Center announces registrar accreditation changes under 569-FZ; original identity-rule page returned 403; exact ESIA scope unverified.,https://www.iana.org/domains/root/db;https://cctld.ru/en/media/news/kc/40770/;https://cctld.ru/en/media/news/kc/40983/
+E9,DNS 劫持通常始于获取可修改 DNS 记录的账号凭据；Sea Turtle 战役影响至少 40 个组织、13 个国家，且包括注册商与注册局；CISA 发布 ED 19-01,[12][13],B,R4,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,PARTIAL,Cisco Talos documents registrar compromise and DNS hijacking; CISA directive search extract confirms incidents. Exact campaign totals not rechecked; no company-level frequency.,https://blog.talosintelligence.com/seaturtle/
+E10,MFA 使被入侵风险下降 99.22%（泄露凭据情形下 98.56%），样本为 Azure AD 可疑活动账号,[11],B（适用性受限）,K1,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,VERIFIED,arXiv abstract confirms 99.22% and 98.56% reductions in studied Azure AD population; not a registrar-specific effect estimate.,https://arxiv.org/abs/2305.00945
+E11,Google 报告约 70% 的故障来自对线上系统的变更,[15],C（单一机构）,R5,CLAUDE_REPORTED_NOT_REVERIFIED,,NOT_REVIEWED,No new external review in this sprint.,
+E12,ITIC 自报调查：>90% 大中型企业称每小时停机成本 >30 万美元,[16],C,3.3 合理性检查,CLAUDE_REPORTED_NOT_REVERIFIED,,NOT_REVIEWED,No new external review in this sprint.,
+E13,**证据缺口**：未检索到 .io 声誉冲击或 SaaS 域名迁移成本的公开基准数据,—,D,R3、R1a/R5 的 I,CLAUDE_REPORTED_NOT_REVERIFIED,2026-11-29,GAP,No direct company data supplied; not a systematic literature search.,
+C1,Risk matrix and consequence reduction,CP5408 L10 slide 20;26,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+C2,ALE ROI TCO and GQM,CP5408 L10 slide 27–33,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+C3,Measurement scale and data sources,CP5408 L10 slide 40–44,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+C4,Analysis and data preparation,CP5408 L10 slide 49–53,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+C5,Custom scoring and normalization,CP5408 L10 slide 59–61,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+C6,Governance and assurance,CP5408 L10 slide 66;74–77,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+C7,Risk criteria RMF COBIT BIA ITSCM,CP5408 L10 slide 83–89,course,methodology,COURSE_CONTENT_INSPECTED,,COURSE_INSPECTED,Previously inspected course material; methodology only.,
+E14,ICANN issued RegisterFly accreditation termination notice in March 2007.,ICANN 2007,B,R8; Q3,NEW_SOURCE,2026-11-29,VERIFIED,"Official announcement; supports existence, not incidence rate or universal ccTLD transfer rules.",https://www.icann.org/en/announcements/details/termination-of-registerflycom-registrar-accreditation-agreement-16-3-2007-en

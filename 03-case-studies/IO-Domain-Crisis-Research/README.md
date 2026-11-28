@@ -17,7 +17,7 @@ flowchart LR
 
 ![Evidence status](05_Visualisations/evidence_status.svg)
 
-Run from this folder: `python 03_Notebooks/src/original_model.py`, `python 03_Notebooks/src/validation.py`, `python -m unittest discover -s 03_Notebooks/tests -v`. Open `03_Notebooks/NB04A_Evidence_Validation.ipynb` in Jupyter; dependencies in 03_Notebooks/requirements.txt. The original script is preserved as a comparison; corrected model primitives are tested but no corrected ranking is released. 12 candidate risk records are blocked because quantitative inputs are unresolved. Evidence source claims are transcribed, not externally verified; course content inspected. Next: WP01 evidence audit, BIA, and parameter review; then NB01/NB02. Q1 stakeholder research can proceed in parallel. Historical Sprint 1 baseline; directory migration does not imply Sprint 2A parameter validation.
+Run from this folder: `python 03_Notebooks/src/original_model.py`, `python 03_Notebooks/src/validation.py`, `python -m unittest discover -s 03_Notebooks/tests -v`. Open `03_Notebooks/NB04A_Evidence_Validation.ipynb` in Jupyter; dependencies in 03_Notebooks/requirements.txt. The original script is preserved as a comparison; corrected model primitives are tested but no corrected ranking is released. 12 candidate risk records are blocked because quantitative inputs are unresolved. Sprint 2A records partial claim-level verification; numerical parameters remain unresolved. Next: WP01 evidence audit, BIA, and parameter review; then NB01/NB02. Q1 stakeholder research can proceed in parallel. Historical Sprint 1 baseline; directory migration does not imply Sprint 2A parameter validation.
 
 ## Structure
 - [Evidence and data](01_Evidence/)
@@ -28,4 +28,7 @@ Run from this folder: `python 03_Notebooks/src/original_model.py`, `python 03_No
 - [Reports](06_Report/)
 - [Archive](07_Archive/)
 
-[Sprint 2A evidence report](06_Report/SPRINT2A_REPORT.md) records the next research checkpoint; CSV and validator upgrades are pending. Historical notebooks and original checksum manifest are retained in the archive.
+[Sprint 2A evidence report](06_Report/SPRINT2A_REPORT.md) records the next research checkpoint; CSV and validator upgrades are integrated in Sprint 2A. Historical notebooks and original checksum manifest are retained in the archive.
+
+## Sprint 2A
+Run [NB04A](03_Notebooks/NB04A_Evidence_Validation.ipynb) in Colab using the numbered paths. 21 evidence records and 12 blocked formal risk inputs are expected. The historical result CSV and SVG must be refreshed by executing NB04A; save generated files separately from notebook commits. No corrected strategy ranking is released.

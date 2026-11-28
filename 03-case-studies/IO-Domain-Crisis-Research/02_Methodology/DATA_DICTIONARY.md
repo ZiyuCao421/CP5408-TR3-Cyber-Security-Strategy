@@ -17,3 +17,6 @@ UTF-8 CSV, header row, empty means unknown, zero means measured/explicit zero. I
 Input hashes and validation output in 04_Results/. Legacy and corrected data are separate. Notebook runs from case-study root or 03_Notebooks/; outputs do not imply approval.
 
 Canonical input path: `01_Evidence/data/`. Historical hashes in `07_Archive/manifest_sprint1.sha256` refer to the pre-migration layout.
+
+## Sprint 2A extension
+`review_status` records claim-level verification (VERIFIED, PARTIAL, GAP, NOT_REVIEWED, COURSE_INSPECTED); `review_urls`, `review_date`, `review_note` record scope. Original reported grades and claims are preserved, not endorsed. `parameter_basis` and `approval_ref` are separately required for formal inputs. `scenario_parameters.csv` preserves legacy assumptions for reproduction only. The formal gate requires a verified external claim plus direct parameter evidence and documented approval; these flags are necessary but not proof of correctness. Human review must check applicability. Conditional risks still need a separate trigger probability in the future model.

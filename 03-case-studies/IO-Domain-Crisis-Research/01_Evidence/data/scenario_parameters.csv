@@ -1,0 +1,19 @@
+parameter,low,mode,high,basis,source,approval_ref,limitation
+R1a_A,0.25,0.45,0.7,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R1a_B,0.25,0.5,0.75,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R1a_C,0.3,0.6,0.85,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R1a_I,0.3,1.0,3.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R1b_P,0.0005,0.003,0.01,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R1b_I,8.0,15.0,40.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R2_P,0.04,0.15,0.4,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R2_I,0.2,1.5,6.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R3_P,0.03,0.12,0.4,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R3_I,0.1,0.6,3.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R4_P,0.01,0.05,0.15,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R4_I,2.0,7.0,20.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R5_Pd,0.05,0.2,0.5,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R5_I,0.3,1.5,6.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R6_P,0.05,0.2,0.5,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R6_I,0.2,1.0,4.0,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R7_P,0.06,0.35,0.6,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.
+R7_I,0.05,0.15,0.5,SCENARIO,legacy_inputs.csv,,Uncalibrated original-model assumption; only for original-model reproduction; not mapped into corrected model.

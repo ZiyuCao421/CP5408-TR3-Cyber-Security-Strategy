@@ -1,0 +1,6 @@
+scenario,notice_year,transition_years,horizon_years,basis
+no_notice,,5,5,illustrative no notice
+notice_at_start,0,5,5,illustrative boundary
+notice_year1,1,5,5,illustrative default period
+notice_year3,3,5,5,illustrative default period
+extended_period,0,10,5,illustrative extension

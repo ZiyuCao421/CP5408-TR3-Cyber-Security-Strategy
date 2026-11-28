@@ -1,0 +1,8 @@
+scenario,recovery_minutes,basis
+io_removal,1440,ILLUSTRATIVE_STRESS_TEST
+io_dns_failure,120,ILLUSTRATIVE_STRESS_TEST
+registrar_admin_failure,60,ILLUSTRATIVE_STRESS_TEST
+shared_dns_failure,180,ILLUSTRATIVE_STRESS_TEST
+identity_failure,90,ILLUSTRATIVE_STRESS_TEST
+alt_dns_failure,120,ILLUSTRATIVE_STRESS_TEST
+io_and_alt_dns,1440,ILLUSTRATIVE_STRESS_TEST

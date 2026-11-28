@@ -1,0 +1,9 @@
+scenario,failed_nodes,description,basis
+normal,,Normal operation,ASSUMED
+io_removal,IO_ZONE,Loss of .io delegation,ASSUMED
+io_dns_failure,IO_DNS,Primary authoritative DNS fails,ASSUMED
+registrar_admin_failure,IO_REGISTRAR_ADMIN,Registrar administrative access unavailable; existing delegation unchanged,ASSUMED
+shared_dns_failure,SHARED_DNS,Common DNS provider outage,ASSUMED
+identity_failure,IDENTITY_BACKEND,Shared identity backend outage,ASSUMED
+alt_dns_failure,ALT_DNS,Alternative authoritative DNS unavailable,ASSUMED
+io_and_alt_dns,IO_ZONE;ALT_DNS,Combined loss of primary namespace and alternate DNS,ASSUMED

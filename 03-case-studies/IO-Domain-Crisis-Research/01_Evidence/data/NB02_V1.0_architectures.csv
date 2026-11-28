@@ -1,0 +1,5 @@
+architecture,alternate_namespace,independent_dns,client_readiness,basis
+A_PRIMARY_ONLY,0,0,0,ASSUMED
+D_SHARED_DNS,1,0,1,ASSUMED
+D_INDEPENDENT_DNS,1,1,1,ASSUMED
+D_UNREADY_CLIENTS,1,1,0,ASSUMED
